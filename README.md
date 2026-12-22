@@ -1,10 +1,11 @@
-# stvor-site
+# Stvor documentation site
 
 Marketing site and technical documentation for [Stvor](https://stvor.xyz) — pre-execution verification for AI agents that move money.
 
-**Production:** https://stvor.xyz  
-**API:** https://api.stvor.xyz (`POST /commitments`, `/verify`, `/receipt`)  
-**Hackathon reference:** https://nous.stvor.xyz (attack sim, agent arena, Stripe escrow — separate from production API)
+- [Payment verification service and SDK](https://github.com/stvor-hq/core) contain the API implementation, client, receipt verifier, and tests.
+- [Stvor website](https://stvor.xyz) documents the product and integration flow.
+- [Nous hackathon prototype](https://github.com/sapogeth/nous-stvor) contains the earlier demonstration.
+- [Browser messaging prototype](https://github.com/sapogeth/stvor) documents the earlier research under the same name.
 
 ## What Stvor is
 
@@ -66,7 +67,7 @@ Deployed on Vercel from `main`. Push triggers production build.
 
 ## License
 
-Reference code is **MIT** licensed (see GitHub). Site content © Stvor.
+Check package-specific license declarations in the linked implementation. This site checkout has no root license file.
 
 ---
 
